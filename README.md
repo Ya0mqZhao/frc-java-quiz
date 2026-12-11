@@ -1,6 +1,6 @@
 # FRC Java Programming — Skills Check
 
-Name: ____________________________   Date: ____________   Score: ______ / 100
+Name: Logan Westerlund  Date: 12/10/2026   Score: ______ / 100
 
 Time: 60 minutes. Closed book, no IDE, no computer, no Google. Write your thinking when you are not sure — a good reason behind a wrong answer still earns points. You are writing by hand, so small typos will not lose you points.
 
@@ -22,9 +22,9 @@ y[0] = 9;
 System.out.println(x[0]);
 ```
 
-Line 1: ____________   Line 2: ____________
+Line 1: Line one shows int a and b which a = 5 and b = a but b is also 9 and when the system prints out the code it will show up as *a* which is 5 Line 2: Line two is kinda the same as Line 1 but adding brackets you still have to same numbers but now theres a [0] in the system print out and x which equals to {5} is outside of the bracket in the System when you multiply those two you get 0 so it will print out 0 or [0]
 
-Why:
+Why: I think they differ because the codes are very different from eachother as we can see the first line is printing out a which equals to 5 so it will print out the number 5 as for second line it will print out 0 or [0] because your multiplying 5 by 0 which will just get you 0 again.
 
 &nbsp;
 
@@ -38,12 +38,11 @@ Why:
 int loops = 75;
 double secondsA = loops / 50;
 double secondsB = loops / 50.0;
-System.out.println(secondsA);
-System.out.println(secondsB);
+System.out.println(secondsA); first line
+System.out.println(secondsB); second line
 ```
 
-First line: ____________   Second line: ____________
-
+First line: The first one will print out 50 loops every 20 ms and 20 ms in seconds is 0.02 seconds which is still 20 ms so if it ran 50 spins every 20 ms it print out 100 spins every second Second line: The second line is just the same thing as the first but you add .0 so it still be the same as line one
 **A3 (6 points).** What does this print?
 
 ```java
@@ -65,7 +64,7 @@ public class Counter {
 }
 ```
 
-Output: ____________
+Output: 
 
 ## Part B — Find the bug (24 points)
 
@@ -82,13 +81,13 @@ if (stick > 0.1 || stick > -0.1) {
 }
 ```
 
-What is wrong, and what will the robot do:
+What is wrong, and what will the robot do: theres nothing in the parentheses so the robot will go nowhere and won't move at all.
 
 &nbsp;
 
 &nbsp;
 
-Fix:
+Fix: add a button in the parentheses (ex: double stick = m_controller.getLeftY(Y)
 
 &nbsp;
 
@@ -104,13 +103,13 @@ for (int i = 1; i <= speeds.length; i++) {
 }
 ```
 
-What is wrong, and what will happen:
+What is wrong, and what will happen: The total is equaled to the total which is addistion to speed which is i and i = 1 and 1+0=1 so the robot will move at the speed of 1
 
 &nbsp;
 
 &nbsp;
 
-Fix:
+Fix: Make the double total speed into a different number but 0
 
 &nbsp;
 
@@ -127,13 +126,13 @@ if (mode == "AUTO" && enabled = true) {
 }
 ```
 
-What is wrong, and what will happen:
+What is wrong, and what will happen: there is not string attached to runAuto and it won't do an Automatic action when there is no string attach to the runAuto code
 
 &nbsp;
 
 &nbsp;
 
-Fix:
+Fix: add String mode to the Auto so it can run (String mode = runAuto();
 
 &nbsp;
 
@@ -223,6 +222,7 @@ public class AveragingSensor implements Sensor {
 ## Part D — Explain and reason (20 points)
 
 **D1 (6 points).** A student writes `Thread.sleep(1000)` inside the robot's `periodic()` method to wait for a motor to reach its position. Explain why this is a bad idea in a robot loop, and say what they should do instead.
+I think it be a bad idea because the robot would loop 1000 time and it be to much for the robot to handle of a periodic time so instead the student should lower the Thread.sleep to a lower number and not put it in the 'periodic()'
 
 &nbsp;
 
@@ -232,7 +232,7 @@ public class AveragingSensor implements Sensor {
 
 &nbsp;
 
-**D2 (6 points).** Explain the difference between `==` and `.equals()` in Java, and say which one is correct for comparing two `String` values. Give one sentence on why the wrong one sometimes still works.
+**D2 (6 points).** Explain the difference between `==` and `.equals()` in Java, and say which one is correct for comparing two `String` values. Give one sentence on why the wrong one sometimes still works. The difference between '==' and '.equals()' is == is something that the code will run in like for example: double secondsA = loop means that whenever a code say System.out.println() if you put double secondsA in the brackets in System.out.println() it will listen to what is = to that code (System.out.println(double secondsA)) .equal() you can connect it to something like String (ex: String.equal()) and you can 
 
 &nbsp;
 
