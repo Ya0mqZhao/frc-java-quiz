@@ -143,8 +143,19 @@ Fix: add String mode to the Auto so it can run (String mode = runAuto();
 **C1 (10 points).** Write a method that returns the average of a `double[]`. It must return 0 if the array is empty or null. Do not change the array.
 
 ```java
-public static double average(double[] values) {
-```
+` public static double average(double[] values) {
+    if (values == null || values.length == 0) {
+        return 0;
+    }
+
+    double sum = 0;
+
+    for (int i = 0; i < values.length; i++) {
+        sum += values[i];
+    }
+
+    return sum / values.length;
+}
 
 &nbsp;
 
